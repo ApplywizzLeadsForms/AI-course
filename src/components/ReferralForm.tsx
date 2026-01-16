@@ -144,7 +144,7 @@ export default function InstagramReferralForm({ reelSource = "mahesh" }: { reelS
 
   <br /><br />
 
-  <p>Regards,<br/>Team ApplyWizz</p>
+  
 `
 
         })
