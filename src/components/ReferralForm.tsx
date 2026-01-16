@@ -50,7 +50,7 @@ export default function InstagramReferralForm({ reelSource = "mahesh_reel" }: { 
 
   const supabaseKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 
-  const caseStudyUrl = "https://testing-readytowork-email-mahesh.vercel.app/salesforce-case-study.pdf";
+  const caseStudyUrl = "https://testing-readytowork-email-mahesh.vercel.app/salesforce-case-study.docx";
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showSuccess, setShowSuccess] = useState(false);
