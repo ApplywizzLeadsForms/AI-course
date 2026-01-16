@@ -36,7 +36,7 @@ const countries = [
   "Zambia", "Zimbabwe"
 ];
 
-export default function InstagramReferralForm({ reelSource = "mahesh_reel" }: { reelSource: string }) {
+export default function InstagramReferralForm({ reelSource = "nikhil-testing" }: { reelSource: string }) {
   const { toast } = useToast();
 
   const [formData, setFormData] = useState({
