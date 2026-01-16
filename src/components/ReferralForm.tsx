@@ -114,14 +114,7 @@ export default function InstagramReferralForm({ reelSource = "mahesh" }: { reelS
   <p>
     As promised, here’s the MAANG-style resume template that has helped candidates structure their profiles for top tech companies.
 
-🔗 Download your template here:
-    <b>15 interview emails</b> in the U.S. job market.
-  </p>
 
-  <p>
-    🔗 <a href="${caseStudyUrl}" target="_blank" download>
-      Click here to download the case study
-    </a>
   </p>
 
   <br />
