@@ -36,7 +36,7 @@ const countries = [
   "Zambia", "Zimbabwe"
 ];
 
-export default function InstagramReferralForm({ reelSource = "nikhil-testing" }: { reelSource: string }) {
+export default function InstagramReferralForm({ reelSource = "narmada" }: { reelSource: string }) {
   const { toast } = useToast();
 
   const [formData, setFormData] = useState({
@@ -105,14 +105,16 @@ export default function InstagramReferralForm({ reelSource = "nikhil-testing" }:
         headers: { "Content-Type": "application/json", "authorization": `Bearer ${supabaseKey}` },
         body: JSON.stringify({
           to: email, // Send email to the client's email address
-          subject: "Salesforce Case Study",
+          subject: "MAANG Resume Template",
          htmlBody: `
   <p>Hi ${firstName} ${lastName}!</p>
 
   <p>Thanks for commenting on our recent reel.</p>
 
   <p>
-    As promised, here’s the <strong>Salesforce case study</strong> showing how our client received
+    As promised, here’s the MAANG-style resume template that has helped candidates structure their profiles for top tech companies.
+
+🔗 Download your template here:
     <b>15 interview emails</b> in the U.S. job market.
   </p>
 
