@@ -50,6 +50,8 @@ export default function InstagramReferralForm({ reelSource = "mahesh_reel" }: { 
 
   const supabaseKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 
+  const caseStudyUrl = "https://testing-readytowork-email-mahesh.vercel.app/salesforce-case-study.pdf";
+
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showSuccess, setShowSuccess] = useState(false);
 
@@ -104,18 +106,45 @@ export default function InstagramReferralForm({ reelSource = "mahesh_reel" }: { 
         body: JSON.stringify({
           to: email, // Send email to the client's email address
           subject: "Salesforce Case Study",
-          htmlBody: `
-           Hi ${firstName} ${lastName}!
+         htmlBody: `
+  <p>Hi ${firstName} ${lastName}!</p>
 
-           Thanks for commenting on our recent reel.
-As promised, here’s the Salesforce case study showing how our client received 15 interview emails in the U.S. job market.
-🔗 Case Study Link:
-https://vamshi-salesforce-case-s-103ipne.gamma.site/
+  <p>Thanks for commenting on our recent reel.</p>
 
- 
- 
-Regards,
-           Team ApplyWizz`
+  <p>
+    As promised, here’s the <strong>Salesforce case study</strong> showing how our client received
+    <b>15 interview emails</b> in the U.S. job market.
+  </p>
+
+  <p>
+    🔗 <a href="${caseStudyUrl}" target="_blank" download>
+      Click here to download the case study
+    </a>
+  </p>
+
+  <br />
+
+  <a
+    href="${caseStudyUrl}"
+    target="_blank"
+    style="
+      display:inline-block;
+      padding:12px 20px;
+      background:#2563eb;
+      color:#ffffff;
+      text-decoration:none;
+      border-radius:6px;
+      font-weight:600;
+    "
+  >
+    Download Case Study
+  </a>
+
+  <br /><br />
+
+  <p>Regards,<br/>Team ApplyWizz</p>
+`
+
         })
       });
 
@@ -133,8 +162,8 @@ Regards,
   return (
     <div className="min-h-screen flex flex-col items-center justify-center px-4 py-6 space-y-4">
       <div className="text-center">
-        <img src="/ApplywizzLogo.png" alt="Apply Wizz" className="h-14 mx-auto mb-2" />
-        <p className="text-sm text-muted-foreground font-medium">Connect with us and be part of something amazing</p>
+        {/* <img src="/ApplywizzLogo.png" alt="Apply Wizz" className="h-14 mx-auto mb-2" />
+        <p className="text-sm text-muted-foreground font-medium">Connect with us and be part of something amazing</p> */}
       </div>
 
       <Card className="w-full max-w-lg shadow-lg border-border">
