@@ -36,7 +36,7 @@ const countries = [
   "Zambia", "Zimbabwe"
 ];
 
-export default function InstagramReferralForm({ reelSource = "mahesh" }: { reelSource: string }) {
+export default function InstagramReferralForm({ reelSource = "Shyam_test" }: { reelSource: string }) {
   const { toast } = useToast();
 
   const [formData, setFormData] = useState({
@@ -100,7 +100,7 @@ export default function InstagramReferralForm({ reelSource = "mahesh" }: { reelS
       setFormData({ firstName: '', lastName: '', email: '', phone: '', country: '', source });
 
     // Send email via Edge Function
-      const emailResponse = await fetch("https://mrsmhqgdwjopasnpohwu.supabase.co/functions/v1/readyToWork_mai_sending", {
+      const emailResponse = await fetch("https://mrsmhqgdwjopasnpohwu.supabase.co/functions/v1/shyam-email", {
         method: "POST",
         headers: { "Content-Type": "application/json", "authorization": `Bearer ${supabaseKey}` },
         body: JSON.stringify({
